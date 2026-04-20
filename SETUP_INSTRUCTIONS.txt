@@ -1,0 +1,44 @@
+# TRIVIO APP - Daily Run Instructions
+# ===================================
+
+## DAILY TERMINAL COMMANDS (Run Every Time)
+# =========================================
+
+### 🥇 TERMINAL 1: Start MongoDB
+C:\mongodb\bin\mongod.exe --dbpath C:\mongodb\data
+
+### 🥈 TERMINAL 2: Start Backend Server
+cd backend
+python -m uvicorn server:app --reload --host 0.0.0.0 --port 8000
+
+### 🥉 TERMINAL 3: Start Frontend Server
+cd frontend
+npm start
+
+---
+
+## ACCESS URLs
+# ============
+Frontend: http://localhost:3000
+Backend:  http://localhost:8000
+Health:   http://localhost:8000/api/health
+
+---
+
+## DEMO LOGIN CREDENTIALS
+# =======================
+Customer: customer@trivio.com / password123
+Creator:  creator@trivio.com / password123
+Admin:    admin@trivio.com / admin123
+
+---
+
+## NOTES
+# ======
+- Prerequisites already installed (MongoDB, Node.js, Python)
+- Dependencies already installed (pip install, npm install done)
+- Database already seeded with demo data
+- Keep all 3 terminals running while developing
+
+---
+# END
